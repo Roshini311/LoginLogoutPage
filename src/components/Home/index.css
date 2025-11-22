@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.message-text {
+  color: #303150;
+  font-size: 32px;
+  font-family: 'Roboto';
+  margin-bottom: 20px;
+}
+
+.home-bg-container {
+  background-color: #f8fafc;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-card-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0px 4px 16px 0px #b5b9ff;
+}
